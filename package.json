@@ -1,0 +1,18 @@
+{
+  "name": "aicourse",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "dev": "node --env-file=.env server.ts",
+    "trainer": "node --env-file=.env create-trainer.ts",
+    "test": "node --test --test-timeout=30000"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@supabase/supabase-js": "2.120.0",
+    "zod": "4.6.7"
+  }
+}

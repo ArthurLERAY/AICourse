@@ -1,0 +1,13 @@
+# Only the properties declared here are pushed to the hosted project (`supabase config push`).
+project_id = "idqlwwfwbhdoekisarxk"
+
+[auth]
+site_url = "https://formation.arthurleray.fr"
+# Accounts are created by the trainer only, through the admin API.
+enable_signup = false
+
+[auth.oauth_server]
+enabled = true
+authorization_url_path = "/oauth/consent"
+# Claude registers itself as an OAuth client when a trainee adds the connector.
+allow_dynamic_registration = true
