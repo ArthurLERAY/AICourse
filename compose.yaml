@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    init: true # node as PID 1 ignores SIGTERM; init forwards it so stops are immediate
+    restart: unless-stopped
+    env_file: .env # secrets stay on the host, never in the image or the repository
+    ports:
+      - "127.0.0.1:${HOST_PORT:?set HOST_PORT to a free port}:3000" # loopback only: the host Caddy is the single public entry
